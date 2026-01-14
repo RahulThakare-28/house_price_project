@@ -1,4 +1,10 @@
-# src/config.py
+
+import os
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MODEL_DIR = os.path.join(BASE_DIR, "models")
+
+BEST_MODEL_NAME = "best_model.joblib"
 
 DATA_PATH = "data/housing.csv"
 
@@ -20,3 +26,7 @@ CATEGORICAL_COLS = [
 # ---------------- SETTINGS ----------------
 RANDOM_STATE = 42
 TEST_SIZE = 0.2
+
+# Ridge & Lasso hyperparameters
+RIDGE_ALPHA = 1.0
+LASSO_ALPHA = 0.1

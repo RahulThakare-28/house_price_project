@@ -1,4 +1,3 @@
-# src/data_cleaning.py
 
 import pandas as pd
 
@@ -23,9 +22,6 @@ def validate_binary_columns(df: pd.DataFrame, binary_cols: list) -> None:
 
 
 def clean_data(df: pd.DataFrame, binary_cols: list) -> pd.DataFrame:
-    """
-    Perform basic cleaning and validation
-    """
     check_missing_values(df)
     df = remove_duplicates(df)
     validate_binary_columns(df, binary_cols)

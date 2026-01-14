@@ -10,6 +10,9 @@ from src.eda import (
 )
 from src.config import NUMERIC_COLS, BINARY_COLS, CATEGORICAL_COLS
 
+from src.train import train_and_compare_models
+from src.model_selection import select_best_model, save_model
+
 
 def main():
     # Load data
@@ -27,4 +30,13 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    #main()
+    trained_models, results = train_and_compare_models()
+
+    best_model_name, best_model = select_best_model(
+        trained_models,
+        results,
+        metric="R2"
+    )
+
+    save_model(best_model)
