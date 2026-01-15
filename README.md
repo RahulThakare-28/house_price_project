@@ -112,6 +112,7 @@ streamlit run app.py
 ```
 
 
+![Project Demo](demo_test.png)
 
 
 
